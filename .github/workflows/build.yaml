@@ -12,11 +12,11 @@ jobs:
     runs-on: ${{ matrix.os }}-latest
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Build the files
         run: |
           g++ ${{ matrix.flags }} hello.cpp -o hello${{ matrix.ext }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.os }}-executable
           path: hello${{ matrix.ext }}
@@ -32,7 +32,7 @@ jobs:
     needs: build
     steps:
       - name: Download artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: ${{ matrix.os }}-executable
       - name: Test
