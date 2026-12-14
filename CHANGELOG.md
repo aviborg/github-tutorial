@@ -9,6 +9,9 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 - Community health files, issue and pull request templates.
 - Workflows for releases, code scanning, dependency review, labeling, stale issues and Pages.
 
+### Fixed
+- Labeler workflow no longer uses the restricted `pull_request_target` trigger.
+
 ## [1.0.0]
 
 - First release: Hello World with a cross-platform build workflow.
