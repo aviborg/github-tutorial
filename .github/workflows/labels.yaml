@@ -1,0 +1,32 @@
+# Creates or updates the labels in .github/labels.yml (never deletes any)
+name: Sync labels
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/labels.yml", ".github/workflows/labels.yaml"]
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Sync
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          python3 -c '
+          import json, yaml
+          for l in yaml.safe_load(open(".github/labels.yml")):
+              print(json.dumps(l))
+          ' | while read -r line; do
+            name=$(jq -r .name <<<"$line")
+            color=$(jq -r .color <<<"$line")
+            desc=$(jq -r .description <<<"$line")
+            gh label create "$name" --color "$color" --description "$desc" --force
+          done
