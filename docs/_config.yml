@@ -1,0 +1,12 @@
+title: GitHub DevOps Tutorial
+description: A hands-on tour of GitHub, with working examples in the repository
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+relative_links:
+  enabled: true
+  collections: false
+repository: aviborg/github_tutorial
+show_downloads: false
