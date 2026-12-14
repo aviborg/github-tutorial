@@ -27,6 +27,8 @@ This project has nothing to package, so there is no example.
 
 ## Pages
 1. **Settings → Pages → Source: GitHub Actions**.
-2. **Actions → Pages → Run workflow**.
+2. Push a change to `docs/` on `main`, or run **Actions → Pages → Run workflow**.
+
+The site is built by Jekyll from `docs/` (`_config.yml` sets the theme).
 
 The site is published at `https://aviborg.github.io/github_tutorial/`.

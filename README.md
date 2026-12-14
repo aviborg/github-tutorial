@@ -1,7 +1,7 @@
 # github DevOps Tutorial
 [![Build](https://github.com/aviborg/github_tutorial/actions/workflows/build.yaml/badge.svg)](https://github.com/aviborg/github_tutorial/actions/workflows/build.yaml)
 
-Start with the walkthrough below, then take the [GitHub feature tour](docs/README.md).
+Start with the walkthrough below, then take the [GitHub feature tour](docs/index.md).
 To take part, see [Contributing](CONTRIBUTING.md).
 
 ![devops-loop](https://github.com/user-attachments/assets/a1ab7fdc-2dc6-4b83-ab5f-7d0520d5a630)

@@ -5,6 +5,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Added
+- GitHub Pages site built from `docs/`, deployed on every docs change.
 - Tutorial chapters in `docs/`.
 - Community health files, issue and pull request templates.
 - Workflows for releases, code scanning, dependency review, labeling, stale issues and Pages.

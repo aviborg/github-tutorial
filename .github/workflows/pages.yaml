@@ -1,8 +1,11 @@
-# Publishes docs/ as a website.
-# First set Settings -> Pages -> Source to "GitHub Actions", then run this manually.
+# Publishes docs/ as a website on every change to docs/ on main.
+# One-time setup: Settings -> Pages -> Source = "GitHub Actions".
 name: Pages
 
 on:
+  push:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/pages.yaml"]
   workflow_dispatch:
 
 permissions:
