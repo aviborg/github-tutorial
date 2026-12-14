@@ -1,5 +1,9 @@
 name: Build
 on: [push]
+permissions:
+  contents: read
+  actions: read
+  packages: read
 jobs:
   build:
     strategy:
