@@ -8,6 +8,7 @@ jobs:
         include:
           - os: windows
             ext: .exe
+            flags: -static
           - os: macos
             ext: .app
     runs-on: ${{ matrix.os }}-latest
@@ -16,7 +17,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Build the files
         run: |
-          g++ hello.cpp -o hello${{ matrix.ext }}
+          g++ ${{ matrix.flags }} hello.cpp -o hello${{ matrix.ext }}
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.os }}-executable
@@ -39,6 +40,7 @@ jobs:
         with:
           name: ${{ matrix.os }}-executable
       - name: Test
+        shell: bash
         run: |
           chmod 755 ./hello${{ matrix.ext }}
           ./hello${{ matrix.ext }}
