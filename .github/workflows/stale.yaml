@@ -1,0 +1,22 @@
+name: Stale
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v11
+        with:
+          days-before-stale: 90
+          days-before-close: 14
+          stale-issue-message: This issue has had no activity for 90 days and will be closed in 14 days.
+          stale-pr-message: This pull request has had no activity for 90 days and will be closed in 14 days.
+          exempt-issue-labels: good first issue,help wanted

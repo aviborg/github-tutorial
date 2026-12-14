@@ -1,0 +1,10 @@
+{
+  "name": "GitHub Tutorial",
+  "image": "mcr.microsoft.com/devcontainers/cpp:1-ubuntu",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.cpptools", "github.vscode-github-actions"]
+    }
+  },
+  "postCreateCommand": "g++ hello.cpp -o hello && ./hello"
+}

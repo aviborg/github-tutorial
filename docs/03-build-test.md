@@ -1,0 +1,31 @@
+# 3. Build and test
+
+A **workflow** (in `.github/workflows/`) is triggered by an **event** and runs **jobs** made of **steps**
+on a **runner**. A step runs a command or uses an **action**.
+
+| File | Trigger | Shows |
+| --- | --- | --- |
+| `build.yaml` | push | Matrix, artifacts, job dependencies (`needs`) |
+| `pull-request.yaml` | pull request | Calling a reusable workflow, dependency review |
+| `reusable-build.yaml` | `workflow_call` | Reusable workflow with inputs |
+| `manual.yaml` | button | Inputs, job summary, safe handling of input |
+| `release.yaml` | tag | Permissions, attestations, releases |
+| `codeql.yaml` | push, pull request, schedule | Code scanning |
+| `labeler.yaml` | `pull_request_target` | Automating pull requests |
+| `stale.yaml` | schedule, button | Housekeeping |
+| `pages.yaml` | button | Deploying to an environment |
+
+`.github/actions/build-hello/` is a **composite action**: your own reusable set of steps.
+
+## Good habits
+- Give each workflow only the `permissions` it needs.
+- Pass untrusted input through `env`, never `${{ }}` inside a script.
+- For third-party actions, consider pinning to a full commit SHA.
+
+## Status badge
+```markdown
+![Build](https://github.com/aviborg/github_tutorial/actions/workflows/build.yaml/badge.svg)
+```
+
+## When it fails
+Open the run under **Actions**, read the log of the red step and use **Re-run failed jobs**.

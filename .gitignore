@@ -1,0 +1,15 @@
+# Build output
+hello
+*.exe
+*.o
+*.obj
+build/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets (never commit these)
+.env

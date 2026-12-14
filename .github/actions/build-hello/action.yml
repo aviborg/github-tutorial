@@ -1,0 +1,29 @@
+name: Build hello
+description: Compile hello.cpp and test it (example of a composite action)
+inputs:
+  flags:
+    description: Extra compiler flags
+    default: ""
+  output:
+    description: Name of the executable
+    default: hello
+outputs:
+  path:
+    description: Path to the built executable
+    value: ${{ steps.build.outputs.path }}
+runs:
+  using: composite
+  steps:
+    - id: build
+      shell: bash
+      env:
+        FLAGS: ${{ inputs.flags }}
+        OUTPUT: ${{ inputs.output }}
+      run: |
+        # FLAGS is intentionally unquoted so several flags are split
+        g++ $FLAGS hello.cpp -o "$OUTPUT"
+        echo "path=$OUTPUT" >> "$GITHUB_OUTPUT"
+    - shell: bash
+      env:
+        OUTPUT: ${{ inputs.output }}
+      run: bash tests/test.sh "./$OUTPUT"
