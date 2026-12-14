@@ -11,7 +11,7 @@ on a **runner**. A step runs a command or uses an **action**.
 | `manual.yaml` | button | Inputs, job summary, safe handling of input |
 | `release.yaml` | tag | Permissions, attestations, releases |
 | `codeql.yaml` | push, pull request, schedule | Code scanning |
-| `labeler.yaml` | `pull_request_target` | Automating pull requests |
+| `labeler.yaml` | pull request | Automating pull requests (why not `pull_request_target`?) |
 | `stale.yaml` | schedule, button | Housekeeping |
 | `pages.yaml` | button | Deploying to an environment |
 
