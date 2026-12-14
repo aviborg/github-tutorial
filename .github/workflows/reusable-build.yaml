@@ -1,0 +1,37 @@
+# A reusable workflow: called by other workflows with `uses:`
+name: Reusable build
+
+on:
+  workflow_call:
+    inputs:
+      retention-days:
+        type: number
+        default: 1
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu
+            file: hello-linux
+          - os: windows
+            file: hello-windows.exe
+            flags: -static
+          - os: macos
+            file: hello-macos
+    runs-on: ${{ matrix.os }}-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/build-hello
+        with:
+          flags: ${{ matrix.flags }}
+          output: ${{ matrix.file }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.file }}
+          path: ${{ matrix.file }}
+          retention-days: ${{ inputs.retention-days }}

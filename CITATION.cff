@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use this tutorial, please cite it as below."
+title: "GitHub DevOps Tutorial"
+authors:
+  - name: "aviborg"
+repository-code: "https://github.com/aviborg/github_tutorial"

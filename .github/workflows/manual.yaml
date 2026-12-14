@@ -1,0 +1,31 @@
+# Run from the Actions tab: Manual run -> Run workflow
+name: Manual run
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: Who should be greeted?
+        type: string
+        default: World
+      shout:
+        description: Use capital letters
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greet
+        env:
+          # Pass user input through env, never directly into a script
+          NAME: ${{ inputs.name }}
+          SHOUT: ${{ inputs.shout }}
+        run: |
+          msg="Hello $NAME!"
+          if [[ "$SHOUT" == "true" ]]; then msg="${msg^^}"; fi
+          echo "$msg"
+          echo "### $msg" >> "$GITHUB_STEP_SUMMARY"
