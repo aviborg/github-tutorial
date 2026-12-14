@@ -9,8 +9,6 @@ jobs:
           - os: windows
             ext: .exe
             flags: -static
-          - os: macos
-            ext: .app
     runs-on: ${{ matrix.os }}-latest
     steps:
       - name: Check out repository code
@@ -30,8 +28,6 @@ jobs:
         include:
           - os: windows
             ext: .exe
-          - os: macos
-            ext: .app
     runs-on: ${{ matrix.os }}-latest
     needs: build
     steps:

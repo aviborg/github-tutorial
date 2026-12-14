@@ -21,25 +21,48 @@ int main() {
 ## Create workflow to build the file (Build)
 1. Add file -> +Create new file -> .github/workflows/build.yaml
 ```yaml
-name: Build 
-on: 
- push: 
- workflow_call:
-
+name: Build
+on: [push]
 jobs:
- build_cpp:
-   name: Build C++
-   runs-on: ubuntu-latest
-   steps:
-     - name: Check out repository code
-       uses: actions/checkout@v4
-     - name: Build the file
-       run: g++ hello.cpp -o hello
-     - uses: actions/upload-artifact@v4
-       with:
-         name: ubuntu-executable
-         path: hello
-         retention-days: 1
+  build:
+    strategy:
+      matrix:
+        os: [windows, ubuntu, macos]
+        include:
+          - os: windows
+            ext: .exe
+            flags: -static
+    runs-on: ${{ matrix.os }}-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v4
+      - name: Build the files
+        run: |
+          g++ ${{ matrix.flags }} hello.cpp -o hello${{ matrix.ext }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.os }}-executable
+          path: hello${{ matrix.ext }}
+          retention-days: 1
+  test:
+    strategy:
+      matrix:
+        os: [windows, ubuntu, macos]
+        include:
+          - os: windows
+            ext: .exe
+    runs-on: ${{ matrix.os }}-latest
+    needs: build
+    steps:
+      - name: Download artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.os }}-executable
+      - name: Test
+        shell: bash
+        run: |
+          chmod 755 ./hello${{ matrix.ext }}
+          ./hello${{ matrix.ext }}
 ```
 
 
