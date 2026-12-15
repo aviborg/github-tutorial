@@ -10,6 +10,7 @@ on a **runner**. A step runs a command or uses an **action**.
 | `reusable-build.yaml` | `workflow_call` | Reusable workflow with inputs |
 | `manual.yaml` | button | Inputs, job summary, safe handling of input |
 | `release.yaml` | tag | Permissions, attestations, releases |
+| `deployment-demo.yaml` | button | Environment-gated deployment simulation |
 | `codeql.yaml` | push, pull request, schedule | Code scanning |
 | `labeler.yaml` | pull request | Automating pull requests (why not `pull_request_target`?) |
 | `stale.yaml` | schedule, button | Housekeeping |
