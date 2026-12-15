@@ -1,5 +1,5 @@
 name: Build hello
-description: Compile hello.cpp and test it (example of a composite action)
+description: Compile src/hello.cpp and test it (example of a composite action)
 inputs:
   flags:
     description: Extra compiler flags
@@ -21,7 +21,7 @@ runs:
         OUTPUT: ${{ inputs.output }}
       run: |
         # FLAGS is intentionally unquoted so several flags are split
-        g++ $FLAGS hello.cpp -o "$OUTPUT"
+        g++ $FLAGS src/hello.cpp -o "$OUTPUT"
         echo "path=$OUTPUT" >> "$GITHUB_OUTPUT"
     - shell: bash
       env:

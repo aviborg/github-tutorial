@@ -5,6 +5,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Changed
+- Move the Hello World source file to `src/hello.cpp` and update build and CodeQL workflows to use its new location.
 - README now explains that the site showcases GitHub features along the eight DevOps stages.
 - The old README walkthrough is now chapter 0 of the site.
 - Docs corrected after the macOS runners were removed and the repository was renamed.
