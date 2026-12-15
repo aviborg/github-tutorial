@@ -31,5 +31,5 @@ jobs:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.build-mode }}
       - if: matrix.build-mode == 'manual'
-        run: g++ hello.cpp -o hello
+        run: g++ src/hello.cpp -o hello
       - uses: github/codeql-action/analyze@v4
