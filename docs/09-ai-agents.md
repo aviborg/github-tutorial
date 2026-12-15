@@ -1,6 +1,7 @@
 # 9. AI agents and labels
 
 ## Instructions for agents
+
 | File | Read by |
 | --- | --- |
 | `AGENTS.md` | Most coding agents: the shared rules for this repository |
