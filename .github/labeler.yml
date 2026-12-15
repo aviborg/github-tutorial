@@ -7,3 +7,9 @@ ci:
 code:
   - changed-files:
       - any-glob-to-any-file: ["*.cpp", "tests/**"]
+ai-agent:
+  - changed-files:
+      - any-glob-to-any-file: ["AGENTS.md", "CLAUDE.md", ".claude/**", ".github/agents/**", ".github/copilot-instructions.md"]
+tutorial:
+  - changed-files:
+      - any-glob-to-any-file: ["docs/**"]
