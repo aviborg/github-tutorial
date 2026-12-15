@@ -1,4 +1,4 @@
-# Push a tag such as v1.1.0 to publish a release with binaries
+# Push v1.1.0 to publish, or v1.1.0-rc.1 to create a prerelease draft.
 name: Release
 
 on:
@@ -32,4 +32,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           TAG: ${{ github.ref_name }}
-        run: gh release create "$TAG" dist/* --generate-notes --verify-tag
+        run: |
+          if [[ "$TAG" == *-* ]]; then
+            gh release create "$TAG" dist/* --generate-notes --verify-tag --draft --prerelease
+          else
+            gh release create "$TAG" dist/* --generate-notes --verify-tag
+          fi

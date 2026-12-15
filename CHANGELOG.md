@@ -5,12 +5,14 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Changed
+- Expand the release and deployment guide; prerelease tags now create draft prereleases for review.
 - Move the Hello World source file to `src/hello.cpp` and update build and CodeQL workflows to use its new location.
 - README now explains that the site showcases GitHub features along the eight DevOps stages.
 - The old README walkthrough is now chapter 0 of the site.
 - Docs corrected after the macOS runners were removed and the repository was renamed.
 
 ### Added
+- Add a manually triggered, environment-gated deployment simulation.
 - AI agent configuration: `AGENTS.md`, `CLAUDE.md`, Copilot instructions and agent, three skills.
 - More labels, defined in `.github/labels.yml` and synced by a workflow.
 - GitHub Pages site built from `docs/`, deployed on every docs change.
