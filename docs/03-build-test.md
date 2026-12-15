@@ -13,7 +13,9 @@ on a **runner**. A step runs a command or uses an **action**.
 | `codeql.yaml` | push, pull request, schedule | Code scanning |
 | `labeler.yaml` | pull request | Automating pull requests (why not `pull_request_target`?) |
 | `stale.yaml` | schedule, button | Housekeeping |
-| `pages.yaml` | button | Deploying to an environment |
+| `pages.yaml` | push to `docs/`, button | Deploying to an environment |
+| `labels.yaml` | push to `labels.yml`, button | Keeping labels in a file |
+| `copilot-setup-steps.yml` | button, changes to itself | Preparing the Copilot cloud agent |
 
 `.github/actions/build-hello/` is a **composite action**: your own reusable set of steps.
 The build workflows use Windows and Ubuntu runners. They do not use macOS runners because
