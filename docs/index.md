@@ -4,9 +4,9 @@ title: GitHub DevOps Tutorial
 # GitHub DevOps Tutorial
 
 A hands-on tour of GitHub. Every chapter points to working examples in the
-[repository](https://github.com/aviborg/github_tutorial), which is itself the demo.
+[repository](https://github.com/aviborg/github-tutorial), which is itself the demo.
 
-Start with the [walkthrough in the README](https://github.com/aviborg/github_tutorial#readme),
+Start with the [walkthrough in the README](https://github.com/aviborg/github-tutorial#readme),
 which builds a Hello World project with a cross-platform workflow, then continue with the chapters:
 
 | Chapter | Stage | Covers |
