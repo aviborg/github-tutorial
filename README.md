@@ -32,7 +32,7 @@ jobs:
   build:
     strategy:
       matrix:
-        os: [windows, ubuntu, macos]
+        os: [windows, ubuntu]
         include:
           - os: windows
             ext: .exe
@@ -52,7 +52,7 @@ jobs:
   test:
     strategy:
       matrix:
-        os: [windows, ubuntu, macos]
+        os: [windows, ubuntu]
         include:
           - os: windows
             ext: .exe

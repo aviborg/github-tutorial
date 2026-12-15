@@ -14,6 +14,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Fixed
 - Labeler workflow no longer uses the restricted `pull_request_target` trigger.
+- Build workflows no longer use macOS runners, avoiding runner acquisition timeouts.
 
 ## [1.0.0]
 

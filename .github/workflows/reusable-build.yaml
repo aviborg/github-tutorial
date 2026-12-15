@@ -21,8 +21,6 @@ jobs:
           - os: windows
             file: hello-windows.exe
             flags: -static
-          - os: macos
-            file: hello-macos
     runs-on: ${{ matrix.os }}-latest
     steps:
       - uses: actions/checkout@v7

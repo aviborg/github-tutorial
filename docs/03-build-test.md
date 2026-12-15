@@ -16,6 +16,8 @@ on a **runner**. A step runs a command or uses an **action**.
 | `pages.yaml` | button | Deploying to an environment |
 
 `.github/actions/build-hello/` is a **composite action**: your own reusable set of steps.
+The build workflows use Windows and Ubuntu runners. They do not use macOS runners because
+those runners may be unavailable.
 
 ## Good habits
 - Give each workflow only the `permissions` it needs.
