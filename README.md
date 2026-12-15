@@ -1,8 +1,8 @@
 # github DevOps Tutorial
-[![Build](https://github.com/aviborg/github_tutorial/actions/workflows/build.yaml/badge.svg)](https://github.com/aviborg/github_tutorial/actions/workflows/build.yaml)
+[![Build](https://github.com/aviborg/github-tutorial/actions/workflows/build.yaml/badge.svg)](https://github.com/aviborg/github-tutorial/actions/workflows/build.yaml)
 
-A repo to explore the features of github, start by visiting [https://aviborg.github.io/github_tutorial/](https://aviborg.github.io/github_tutorial/)
-To take part, see [CONTRIBUTING.md](https://github.com/aviborg/github_tutorial?tab=contributing-ov-file).
+A repo to explore the features of github, start by visiting [https://aviborg.github.io/github-tutorial/](https://aviborg.github.io/github-tutorial/)
+To take part, see [CONTRIBUTING.md](https://github.com/aviborg/github-tutorial?tab=contributing-ov-file).
 
 ![devops-loop](https://github.com/user-attachments/assets/a1ab7fdc-2dc6-4b83-ab5f-7d0520d5a630)
 

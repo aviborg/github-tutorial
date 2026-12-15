@@ -2,8 +2,8 @@
 
 ## Branches and commits
 ```bash
-git clone https://github.com/aviborg/github_tutorial.git
-cd github_tutorial
+git clone https://github.com/aviborg/github-tutorial.git
+cd github-tutorial
 git switch -c 12-greet-by-name
 git add hello.cpp
 git commit -m "Greet the user by name"

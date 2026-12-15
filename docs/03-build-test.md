@@ -26,7 +26,7 @@ those runners may be unavailable.
 
 ## Status badge
 ```markdown
-![Build](https://github.com/aviborg/github_tutorial/actions/workflows/build.yaml/badge.svg)
+![Build](https://github.com/aviborg/github-tutorial/actions/workflows/build.yaml/badge.svg)
 ```
 
 ## When it fails

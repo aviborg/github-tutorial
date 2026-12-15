@@ -8,5 +8,5 @@ plugins:
 relative_links:
   enabled: true
   collections: false
-repository: aviborg/github_tutorial
+repository: aviborg/github-tutorial
 show_downloads: false

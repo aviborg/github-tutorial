@@ -15,7 +15,7 @@ Version numbers follow [Semantic Versioning](https://semver.org): `MAJOR.MINOR.P
 
 Verify that a downloaded file was built here:
 ```bash
-gh attestation verify hello-linux --repo aviborg/github_tutorial
+gh attestation verify hello-linux --repo aviborg/github-tutorial
 ```
 
 ## Packages
@@ -31,4 +31,4 @@ This project has nothing to package, so there is no example.
 
 The site is built by Jekyll from `docs/` (`_config.yml` sets the theme).
 
-The site is published at `https://aviborg.github.io/github_tutorial/`.
+The site is published at `https://aviborg.github.io/github-tutorial/`.

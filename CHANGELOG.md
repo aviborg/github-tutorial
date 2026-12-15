@@ -14,7 +14,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Fixed
 - Labeler workflow no longer uses the restricted `pull_request_target` trigger.
-- Build workflows no longer use macOS runners, avoiding runner acquisition timeouts.
+- Repository and GitHub Pages links use the renamed `github-tutorial` repository.
 
 ## [1.0.0]
 
