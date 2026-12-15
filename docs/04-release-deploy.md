@@ -8,7 +8,7 @@ git switch main && git pull
 git tag -a v1.1.0 -m "Version 1.1.0"
 git push origin v1.1.0
 ```
-`release.yaml` then builds for three platforms and publishes the release.
+`release.yaml` then builds for Linux and Windows and publishes the release.
 `.github/release.yml` groups the generated notes by pull request label.
 
 Version numbers follow [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`.

@@ -6,11 +6,16 @@ title: GitHub DevOps Tutorial
 A hands-on tour of GitHub. Every chapter points to working examples in the
 [repository](https://github.com/aviborg/github-tutorial), which is itself the demo.
 
-Start with the [walkthrough in the README](https://github.com/aviborg/github-tutorial#readme),
-which builds a Hello World project with a cross-platform workflow, then continue with the chapters:
+The chapters follow the eight stages of the DevOps loop, each showing the GitHub features that support it:
+
+**Plan → Code → Build → Test → Release → Deploy → Operate → Monitor**
+
+Start with the [walkthrough](00-walkthrough.md), which builds a Hello World project with a build workflow,
+then continue with the chapters:
 
 | Chapter | Stage | Covers |
 | --- | --- | --- |
+| [0. Walkthrough](00-walkthrough.md) | Plan, Code, Build | Create a repository, add code and a workflow in the browser |
 | [1. Plan](01-plan.md) | Plan | Issues, labels, milestones, Projects, Discussions, Wiki |
 | [2. Code](02-code.md) | Code | Branches, commits, pull requests, reviews, forks, Codespaces |
 | [3. Build and test](03-build-test.md) | Build, Test | GitHub Actions |

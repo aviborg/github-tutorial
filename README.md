@@ -6,69 +6,44 @@ To take part, see [CONTRIBUTING.md](https://github.com/aviborg/github-tutorial?t
 
 ![devops-loop](https://github.com/user-attachments/assets/a1ab7fdc-2dc6-4b83-ab5f-7d0520d5a630)
 
-## Create the repo (Plan)
-1. Give it a name
-2. Check the **Add a README file**
-3. Click **Create repository**
+## What is this?
 
-## Create the first source file (Code)
-1. Add file -> +Create new file -> hello.cpp
-```C++
-#include <iostream>
+This repository is a hands-on tour of **GitHub's features**, organised along the eight stages of the
+**DevOps loop** in the picture above:
 
-int main() {
-    std::cout << "Hello World!";
-    return 0;
-}
-```
-2. Commit changes...
+**Plan → Code → Build → Test → Release → Deploy → Operate → Monitor**
 
-## Create workflow to build the file (Build)
-1. Add file -> +Create new file -> .github/workflows/build.yaml
-```yaml
-name: Build
-on: [push]
-jobs:
-  build:
-    strategy:
-      matrix:
-        os: [windows, ubuntu]
-        include:
-          - os: windows
-            ext: .exe
-            flags: -static
-    runs-on: ${{ matrix.os }}-latest
-    steps:
-      - name: Check out repository code
-        uses: actions/checkout@v4
-      - name: Build the files
-        run: |
-          g++ ${{ matrix.flags }} hello.cpp -o hello${{ matrix.ext }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ${{ matrix.os }}-executable
-          path: hello${{ matrix.ext }}
-          retention-days: 1
-  test:
-    strategy:
-      matrix:
-        os: [windows, ubuntu]
-        include:
-          - os: windows
-            ext: .exe
-    runs-on: ${{ matrix.os }}-latest
-    needs: build
-    steps:
-      - name: Download artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: ${{ matrix.os }}-executable
-      - name: Test
-        shell: bash
-        run: |
-          chmod 755 ./hello${{ matrix.ext }}
-          ./hello${{ matrix.ext }}
-```
+It works in two ways:
 
+- **The documentation** is published as a website: [aviborg.github.io/github-tutorial](https://aviborg.github.io/github-tutorial/).
+  It explains each feature and where to find it in GitHub.
+- **The repository itself is the example.** Wherever possible a feature is really used here, so you can open
+  the file, read how it is set up and see it working in the Issues, Pull requests and Actions tabs.
+  Features that need a setting or a paid plan are explained in the chapters instead.
 
+## The DevOps stages and the GitHub features that support them
 
+| Stage | What you do | GitHub features shown | Chapter |
+| --- | --- | --- | --- |
+| **Plan** | Decide what to build and track the work | Issues and issue forms, labels, milestones, Projects, Discussions, Wiki | [1. Plan](docs/01-plan.md) |
+| **Code** | Write and review the change | Branches, commits, pull requests, reviews, CODEOWNERS, forks, Codespaces | [2. Code](docs/02-code.md) |
+| **Build** | Turn the code into something runnable | GitHub Actions workflows, matrix builds, artifacts, reusable workflows, composite actions | [3. Build and test](docs/03-build-test.md) |
+| **Test** | Check that it works before it ships | Jobs that depend on each other, CodeQL code scanning, dependency review | [3. Build and test](docs/03-build-test.md) |
+| **Release** | Package a version for users | Tags, releases, generated release notes, artifact attestations | [4. Release and deploy](docs/04-release-deploy.md) |
+| **Deploy** | Put it where people can use it | Environments, GitHub Pages | [4. Release and deploy](docs/04-release-deploy.md) |
+| **Operate** | Keep it running and secure | Dependabot, security policy, rulesets, stale-issue automation (secrets and variables are explained) | [5. Operate and monitor](docs/05-operate.md), [6. Settings](docs/06-settings.md) |
+| **Monitor** | See what is happening | Security tab, code scanning alerts, Insights, Actions run history, status badge | [5. Operate and monitor](docs/05-operate.md) |
+
+Extra chapters apply to every stage:
+[0. Walkthrough](docs/00-walkthrough.md) (build the first project step by step),
+[7. Markdown](docs/07-markdown.md),
+[8. Tools](docs/08-tools.md) (GitHub CLI, search, shortcuts) and
+[9. AI agents and labels](docs/09-ai-agents.md).
+
+## How to use it
+
+1. Read a chapter on the [website](https://aviborg.github.io/github-tutorial/).
+2. Open the files it mentions in this repository.
+3. Try it yourself: open an issue, start a branch, send a pull request and watch the checks run.
+
+To take part, see [CONTRIBUTING.md](CONTRIBUTING.md). Questions are welcome; see [SUPPORT.md](SUPPORT.md).
