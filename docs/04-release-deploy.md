@@ -63,9 +63,9 @@ This workflow does not automatically deploy a release.
 
 ## Check what you download
 
-An artifact attestation records provenance: which repository and workflow
-built specific bytes. After downloading `hello-linux` from a release, verify
-it with the GitHub CLI:
+An artifact attestation records provenance: a signed claim about specific
+bytes and the workflow that attested them. After downloading `hello-linux`
+from a release, verify it with the GitHub CLI:
 
 ```bash
 gh attestation verify hello-linux \
@@ -76,9 +76,10 @@ gh attestation verify hello-linux \
 
 Replace the repository, workflow and tag with the values you expect. Check the
 result and commit against your own trust policy before running the file.
-Verification is not proof that
-the source, dependencies or build process are safe. Someone who can change the
-trusted workflow may also produce a valid attestation. Attestations require
+Verification is not proof that the source, dependencies or build process are
+safe. Here the publish job attests files downloaded from a separate build job;
+verification alone does not prove how those files were built. Someone who can
+change the trusted workflow may also produce a valid attestation. Attestations require
 supported GitHub plans and tooling; see
 [verification guidance](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations#verifying-artifact-attestations-with-the-github-cli).
 Do not treat a missing or failed verification as success.
