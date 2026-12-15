@@ -1,0 +1,17 @@
+name: Deployment demo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: delivery-demo
+      url: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Simulate deployment
+        run: echo "Deployment approved; no external service was changed."
