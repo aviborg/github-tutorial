@@ -59,7 +59,7 @@ See [Using agent mode](https://docs.github.com/en/copilot/how-tos/copilot-in-you
 
 ## Copilot coding agent on GitHub
 
-The cloud coding agent is useful when a task can be described in an issue and reviewed as a pull request.
+The cloud coding agent is available with paid Copilot plans. It is useful when a task can be described in an issue and reviewed as a pull request. Repository and organization policies can still disable it.
 
 ### Assign an issue
 
@@ -140,7 +140,7 @@ The example is in [`.github/instructions/docs.instructions.md`](../.github/instr
 
 Prompt files are reusable task templates, not always-on instructions. They are stored in `.github/prompts/` and end in `.prompt.md`. In supported IDEs, select the prompt from the prompt picker or reference it in chat.
 
-This repository includes [`.github/prompts/review-docs.prompt.md`](../.github/prompts/review-docs.prompt.md), a prompt for reviewing a documentation change. Prompt-file support and setup vary by client; check the [prompt files guide](https://docs.github.com/en/copilot/how-tos/copilot-chat/use-prompt-files).
+This repository includes [`.github/prompts/review-docs.prompt.md`](../.github/prompts/review-docs.prompt.md), a prompt for reviewing a documentation change. Prompt-file support and setup vary by client; check the [prompt files guide](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-files).
 
 ### Custom agents and skills
 
@@ -150,7 +150,7 @@ This repository's [`tutorial-reviewer`](../.github/agents/tutorial-reviewer.agen
 
 Agent skills are different: they package a procedure and optional scripts or reference material that an agent can load when relevant. This repository has skills under `.claude/skills/`; support and discovery conventions vary between agents. Do not assume every agent automatically reads every skill format.
 
-See [custom agents](https://docs.github.com/en/copilot/concepts/customizations/custom-agents) and [agent skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills).
+See [custom agents](https://docs.github.com/en/copilot/concepts/customizations/custom-agents) and [agent skills](https://docs.github.com/en/copilot/concepts/customizations/agent-skills).
 
 ### MCP tool integration
 
@@ -170,9 +170,9 @@ Before using Copilot with company code, understand the organization's terms and 
 - Check whether content exclusion is available and configured for sensitive paths.
 - Do not paste credentials, private keys, personal data, or confidential material into prompts.
 - Remember that repository instructions are guidance, not an access-control mechanism.
-- Review usage and billing controls, including AI credits or premium usage where applicable.
+- Review usage and billing controls. Current usage is measured in GitHub AI Credits; older premium-request documentation may still apply to some legacy subscriptions.
 
-Useful references: [content exclusion](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion), [Copilot usage and billing](https://docs.github.com/en/copilot/concepts/billing/copilot-requests), and [organization activity data](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/review-activity/review-user-activity-data).
+Useful references: [content exclusion](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion), [usage-based billing for individuals](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing), [usage-based billing for organizations](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing), and [monitoring AI credit usage](https://docs.github.com/en/copilot/how-tos/manage-and-track-spending/monitor-ai-usage), and [organization activity data](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/review-activity/review-user-activity-data).
 
 ## Responsible use and verification
 
