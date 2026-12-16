@@ -20,9 +20,10 @@ This repository's chooser and working examples are in
 [the feature request form](../.github/ISSUE_TEMPLATE/feature_request.yml).
 
 - **Issue types** classify work as a task, bug, feature, or another type. They are defined in the owner or
-  organization's **Settings → Code, planning, and automation → Planning → Issue types**. GitHub includes
-  Task, Bug, and Feature types by default and allows up to 25 types per account. The type can be set in
-  the issue's **Type** field or the form's top-level `type` key. The example forms set `bug` and `feature`.
+  organization's **Settings → Code, planning, and automation → Planning → Issue types**. An account
+  owner or organization administrator manages these settings. GitHub includes Task, Bug, and Feature
+  types by default and allows up to 25 types per account. The type can be set in the issue's **Type**
+  field or the form's top-level `type` key. The example forms set `bug` and `feature`.
 - **Labels** are repository tags such as `bug`, `enhancement`, or `good first issue`. This repository's
   labels are listed in [`.github/labels.yml`](../.github/labels.yml). A label in a form is only applied
   when that label exists in the repository.
@@ -30,7 +31,22 @@ This repository's chooser and working examples are in
   Their required keys are `name`, `description`, and `body`; optional keys include `title`, `labels`,
   `assignees`, `type`, and `projects`. GitHub's docs currently mark issue forms as public preview, so
   details may change. The form schema is not the same as a Markdown issue template, which pre-fills a
-  body of text.
+  body of text. For example, the bug form in this repository uses:
+
+  ```yaml
+  name: Bug report
+  description: Something does not work
+  title: "[Bug]: "
+  labels: [bug]
+  type: bug
+  body:
+    - type: textarea
+      id: what
+      attributes:
+        label: What happened?
+      validations:
+        required: true
+  ```
 - **Template chooser:** `.github/ISSUE_TEMPLATE/config.yml` controls whether blank issues are available
   and can link to help sites with `contact_links`. Here, `blank_issues_enabled: true` allows a blank issue
   as well as the forms. To edit templates in the browser, use **Settings → Features → Issues → Set up
@@ -42,7 +58,8 @@ This repository's chooser and working examples are in
 
 Use the issue's right sidebar to set **Assignees**, **Labels**, **Milestone**, **Projects**, and **Type**.
 Assignees show who is responsible; GitHub allows up to ten per issue. You need the right repository or
-project access to change these fields.
+project access to change these fields. In organization repositories, people with triage access or higher
+can manage issues; some actions, such as pinning an issue, require write access.
 
 A milestone groups issues and pull requests for a release or goal, such as `v1.1.0`, and shows completion
 progress. In the repository, create one from **Issues → Milestones**. Labels and milestones belong to a
@@ -99,12 +116,17 @@ pull requests.
 ## Keep conversations useful
 
 - During triage, search for duplicates, ask for missing details, and use labels and assignees to make the
-  next step clear. A maintainer can pin up to three important issues above the repository's issue list.
-- If an issue is a duplicate, link the original and close it with the **Duplicate** reason. Other close
-  reasons include **Done** and **Not planned**; choose the reason from the menu beside **Close issue**.
+  next step clear. With write access, open an issue and click **Pin issue** in its right sidebar to keep
+  it above the issue list. A repository can have up to three pinned issues.
+- If an issue is a duplicate, comment `Duplicate of #12` to point to the original, or choose **Duplicate**
+  beside **Close issue** and select the issue it duplicates. Closing an issue sets its status to **Done**,
+  **Not planned**, or **Duplicate**. A duplicate timeline marker from a comment requires write access. See
+  [closing an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/closing-an-issue)
+  and [marking duplicates](https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/marking-issues-or-pull-requests-as-a-duplicate).
 - To move an open issue, use **Transfer issue** in its sidebar. You need write access to both repositories.
   They must have the same owner or organization, and an issue from a private repository cannot be moved to
-  a public repository. The old URL redirects to the new issue.
+  a public repository. Comments and assignees move with the issue; labels and milestones are kept when
+  their names match. The old URL redirects to the new issue.
 - Use `owner/repository#12` to reference an issue in another repository. Organization Projects can bring
   issues from multiple repositories into one plan. A project is not a replacement for the issue itself.
 - @mention a person or team when you need their attention. Add a reaction to acknowledge or respond
@@ -112,7 +134,8 @@ pull requests.
   on an issue, are assigned, or are mentioned. You can unsubscribe from the issue or manage notifications
   in your [inbox](https://github.com/notifications).
 - **Saved replies** reuse common comments across repositories. They belong to your personal account; find
-  them under **Profile → Settings → Code, planning, and automation → Saved replies**.
+  them under **Profile picture → Settings → Code, planning, and automation → Saved replies**. See
+  [About saved replies](https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies/about-saved-replies).
 
 For current limits and access requirements, check GitHub's documentation for
 [issue types](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/managing-issue-types),
