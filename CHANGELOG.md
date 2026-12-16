@@ -13,7 +13,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Added
 - Chapter 12 on GitHub Packages and GHCR, with multi-platform publishing, consuming workflows, permissions, billing, lifecycle management, SBOMs and attestations.
-- Dockerfile and GitHub Actions workflows to publish and consume a multi-platform GHCR image.
+- Dockerfile, .dockerignore, and GitHub Actions workflows to validate, publish and consume a multi-platform GHCR image.
 - Chapter 11 on GitHub Copilot, covering chat, completions, agent mode, cloud coding agent, code review, customization, MCP, plans, policies, privacy, usage and responsible use.
 - Copilot examples for path-specific documentation instructions and a reusable documentation-review prompt.
 - Chapter 10 on GitHub data, insights and auditability, with `scripts/report.sh` and a `report.yaml` workflow.
