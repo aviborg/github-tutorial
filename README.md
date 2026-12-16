@@ -32,13 +32,14 @@ It works in two ways:
 | **Release** | Package a version for users | Tags, releases, generated release notes, artifact attestations | [4. Release and deploy](docs/04-release-deploy.md) |
 | **Deploy** | Put it where people can use it | Environments, GitHub Pages | [4. Release and deploy](docs/04-release-deploy.md) |
 | **Operate** | Keep it running and secure | Dependabot, security policy, rulesets, stale-issue automation (secrets and variables are explained) | [5. Operate and monitor](docs/05-operate.md), [6. Settings](docs/06-settings.md) |
-| **Monitor** | See what is happening | Security tab, code scanning alerts, Insights, Actions run history, status badge | [5. Operate and monitor](docs/05-operate.md) |
+| **Monitor** | See what is happening | Security tab, code scanning alerts, Insights, Actions run history, status badge, report script and audit log explained | [5. Operate and monitor](docs/05-operate.md) |
 
 Extra chapters apply to every stage:
 [0. Walkthrough](docs/00-walkthrough.md) (build the first project step by step),
 [7. Markdown](docs/07-markdown.md),
 [8. Tools](docs/08-tools.md) (GitHub CLI, search, shortcuts) and
-[9. AI agents and labels](docs/09-ai-agents.md).
+[9. AI agents and labels](docs/09-ai-agents.md) and
+[10. Data, insights and auditability](docs/10-data-and-auditability.md).
 
 ## How to use it
 
