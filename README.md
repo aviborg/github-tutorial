@@ -39,7 +39,7 @@ Extra chapters apply to every stage:
 [7. Markdown](docs/07-markdown.md),
 [8. Tools](docs/08-tools.md) (GitHub CLI, search, shortcuts, API),
 [9. AI agents and labels](docs/09-ai-agents.md),
-[10. Data, insights and auditability](docs/10-data-and-auditability.md), and
+[10. Data, insights and auditability](docs/10-data-and-auditability.md),
 [11. GitHub Copilot](docs/11-copilot.md) (chat, completions, agents, code review and customization),
 [12. GitHub Packages](docs/12-packages.md) (package registries, GHCR, multi-platform images and secure publishing).
 
