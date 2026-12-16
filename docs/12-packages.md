@@ -193,7 +193,7 @@ The registry determines which models are supported:
 | Apache Maven | Repository-scoped only |
 | Gradle | Repository-scoped only |
 
-For granular packages, roles are **Read**, **Write**, and **Admin**. Read permits download; Write permits upload and download; Admin can also manage package settings and access. Package administrators can grant access to users and teams, and can grant a repository access for its Actions workflows.
+For granular packages, roles are **Read**, **Write**, and **Admin**. Read permits download; Write permits upload and download; Admin can also manage package settings and access. Package administrators can grant access to users and teams, including external collaborators when organization policies allow it, and can grant a repository access for its Actions workflows.
 
 A public GHCR package can be pulled anonymously. Most other GitHub Packages registries require authentication even for public packages. Do not assume that public visibility means every registry can be consumed without credentials.
 
