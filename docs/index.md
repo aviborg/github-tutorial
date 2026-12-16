@@ -28,3 +28,4 @@ then continue with the chapters:
 | [10. Data, insights and auditability](10-data-and-auditability.md) | Monitor | Insights, audit log, APIs and rate limits, webhooks, a report script |
 | [11. GitHub Copilot](11-copilot.md) | Code, Build, Test | Chat, completions, agent mode, cloud coding agent, code review and customization |
 | [12. GitHub Packages](12-packages.md) | Release, Deploy | Package registries, GHCR, multi-platform images, permissions, publishing and provenance |
+| [13. GitHub Projects](13-projects.md) | Plan, Monitor | Project fields, views, workflows, roadmaps, insights, templates and GraphQL API |
