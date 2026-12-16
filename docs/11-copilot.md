@@ -81,8 +81,9 @@ The cloud coding agent is available with paid Copilot plans. It is useful when a
 2. In the **Assignees** section, choose **Copilot**.
 3. Add optional instructions, such as relevant files, design constraints, or tests to run.
 4. Select a custom agent or model if those options are available.
-5. Start the task and follow its progress.
-6. When it finishes, review the pull request, its commits, and its checks.
+5. Choose the interaction and tool-permission mode offered by the interface. Prefer interactive or approval-required operation; avoid automatically approving all tools, paths, and URLs unless the environment is deliberately isolated and trusted.
+6. Start the task and follow its progress.
+7. When it finishes, review the pull request, its commits, and its checks.
 
 Assigning an issue to Copilot starts work and creates a pull request. Copilot receives the issue title, description, and comments that exist when it is assigned. Add later feedback to the pull request conversation.
 
