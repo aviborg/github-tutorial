@@ -26,4 +26,4 @@ then continue with the chapters:
 | [8. Tools](08-tools.md) | All | GitHub CLI, search, shortcuts, API |
 | [9. AI agents and labels](09-ai-agents.md) | All | AGENTS.md, skills, custom agents, label management |
 | [10. Data, insights and auditability](10-data-and-auditability.md) | Monitor | Insights, audit log, APIs and rate limits, webhooks, a report script |
-| [11. GitHub Copilot](11-copilot.md) | Code, Build, Test | Chat, completions, agent mode, cloud coding agent, code review and customization |
+| [11. GitHub Copilot](11-copilot.md) | Code, Build, Test | Chat, completions, agent mode, cloud coding agent, code review and customization |\n| [12. GitHub Packages](12-packages.md) | Release, Deploy | Package registries, GHCR, multi-platform images, permissions, publishing and provenance |
