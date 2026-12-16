@@ -2,6 +2,7 @@ name: Feature request
 description: Suggest a new topic or improvement
 title: "[Feature]: "
 labels: [enhancement]
+type: feature
 body:
   - type: textarea
     id: idea
