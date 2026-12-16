@@ -260,6 +260,7 @@ The attestation uses the image's fully qualified name and digest, not a tag. Tag
 Consumers can verify the attestation with GitHub CLI:
 
 ```bash
+docker login ghcr.io
 gh attestation verify \
   oci://ghcr.io/aviborg/github-tutorial:main \
   --repo aviborg/github-tutorial
