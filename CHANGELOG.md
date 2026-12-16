@@ -22,6 +22,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 - Workflows for releases, code scanning, dependency review, labeling, stale issues and Pages.
 
 ### Fixed
+- Preserve leading zeros in label colors when syncing labels.
 - Labeler workflow no longer uses the restricted `pull_request_target` trigger.
 - Repository and GitHub Pages links use the renamed `github-tutorial` repository.
 

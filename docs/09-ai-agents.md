@@ -21,7 +21,8 @@ Assign an issue to an agent or mention it in a comment, then review the pull req
 Agents should never push to `main`, and the same rulesets and checks apply to them.
 
 ## Labels
-`.github/labels.yml` lists all labels, and `.github/workflows/labels.yaml` creates them (run it from the
-Actions tab). Edit the file and merge to change a label. `.github/labeler.yml` adds labels to pull requests
+`.github/labels.yml` lists all labels, and `.github/workflows/labels.yaml` creates or updates them (run it from the
+Actions tab). Write each color as a quoted six-digit hex code, such as `"000000"`, so YAML keeps the leading zeros.
+Run `bash tests/test-labels.sh` to check the colors. Edit the file and merge to change a label. `.github/labeler.yml` adds labels to pull requests
 by the files they touch. Labels are grouped by use: type (`bug`, `enhancement`), area (`ci`, `code`, `tutorial`),
 status (`needs triage`, `in progress`, `blocked`) and `priority: high|medium|low`.
