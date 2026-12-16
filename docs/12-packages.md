@@ -76,7 +76,7 @@ Replace the example digest with the digest reported by the registry. Never copy 
 
 This repository includes a small multi-stage [Dockerfile](../Dockerfile). It compiles `src/hello.cpp` and copies the resulting executable into a small runtime image. The final image runs as a non-root user and includes OCI metadata labels for its source repository, description, and license.
 
-The workflow [`.github/workflows/publish-container.yaml`](../.github/workflows/publish-container.yaml) publishes the image to GHCR. A separate [container build check](../.github/workflows/container-check.yaml) builds both platforms on pull requests without publishing anything. The ` .dockerignore` file keeps repository metadata and documentation out of the Docker build context.
+The workflow [`.github/workflows/publish-container.yaml`](../.github/workflows/publish-container.yaml) publishes the image to GHCR. A separate [container build check](../.github/workflows/container-check.yaml) builds both platforms on pull requests without publishing anything. The `.dockerignore` file keeps repository metadata and documentation out of the Docker build context.
 
 The publishing workflow:
 
@@ -278,7 +278,7 @@ gh attestation verify \
   --repo aviborg/github-tutorial
 ```
 
-Verify against the repository and workflow you actually trust. A valid attestation says that the identified workflow produced or attested the subject; it does not prove the source code, dependencies, build environment, or workflow itself is safe. Protect workflow files, pin third-party Actions to reviewed commit SHAs, restrict token permissions, and review the resulting SBOM and provenance. The example uses major-version tags for readability; pin every third-party Action to a reviewed full commit SHA in a production workflow, and use Dependabot to propose updates.
+Verify against the repository and workflow you actually trust. A valid attestation says that the identified workflow produced or attested the subject; it does not prove the source code, dependencies, build environment, or workflow itself is safe. Protect workflow files, pin third-party Actions to reviewed commit SHAs, restrict token permissions, and review the resulting SBOM and provenance. The example uses major-version tags for readability; pin every third-party Action to a reviewed full commit SHA in a production workflow, and use Dependabot to propose updates. Artifact attestations are available on current GitHub plans, but private or internal repositories require GitHub Enterprise Cloud; on Free, Pro, and Team they are limited to public repositories.
 
 See [artifact attestations](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations), [verifying container image attestations](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations#verifying-artifact-attestations), and [Docker Buildx provenance and SBOM](https://docs.docker.com/build/metadata/attestations/).
 
