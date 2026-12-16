@@ -373,11 +373,19 @@ gh api graphql -f query='
   -F option=OPTION_NODE_ID
 ```
 
-The token or GitHub Actions job needs the appropriate project permissions (commonly
-`read:project` and/or `project` for a personal access token, or the corresponding
-`read:project` / `project` repository permission for a fine-grained token or workflow,
-depending on the operation). Organization policy and the token owner's access still apply.
-Use the least privilege needed and keep tokens out of logs.
+For command-line queries, authenticate with `gh auth login --scopes "read:project"`;
+for mutations, use `gh auth login --scopes "project"`. The classic PAT scopes are
+`read:project` for read-only access and `project` for reads and writes.
+
+In GitHub Actions, the default `GITHUB_TOKEN` is repository-scoped and cannot access
+Projects v2. For an organization-owned project, GitHub recommends a GitHub App installation
+token with read/write access to organization Projects (plus the required repository
+permissions for the workflow's issue or pull-request operations). For a user-owned project,
+a classic PAT with `project` and `repo` scopes is the documented option; store it as a
+secret. Do not assume that adding `projects: write` to `permissions:` makes
+`GITHUB_TOKEN` able to update a Projects v2 board. The token owner's access and
+organization policy still apply. Use the least privilege needed and keep credentials out
+of logs.
 
 Important API distinctions:
 
