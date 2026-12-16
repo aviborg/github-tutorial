@@ -46,7 +46,7 @@ Use the smallest useful context:
 
 Check the sources and references in the answer. A citation or file link helps you verify where an answer came from; it does not prove that the interpretation is correct.
 
-See [repository indexing](https://docs.github.com/en/copilot/concepts/prompting-and-context/repository-indexing), [asking questions in GitHub](https://docs.github.com/en/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-github), and [Copilot Spaces](https://docs.github.com/en/copilot/concepts/copilot-spaces/about-copilot-spaces).
+See [repository indexing](https://docs.github.com/en/copilot/concepts/prompting-and-context/repository-indexing), [asking questions in GitHub](https://docs.github.com/en/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-github), and [Copilot Spaces](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces).
 
 **Try it:** Open `hello.cpp` and ask Copilot Chat to explain the program. Then ask it to suggest a unit test. Review the suggestion before using it.
 
@@ -181,10 +181,12 @@ For organizations, owners can assign seats and configure policies that control f
 Before using Copilot with company code, understand the organization's terms and data controls:
 
 - Review the applicable product terms, privacy documentation, and organization policy.
-- Check whether content exclusion is available and configured for sensitive paths.
+- Check whether content exclusion is available and configured for sensitive paths. Content exclusion is a policy feature for eligible Business and Enterprise customers; it is not a filesystem permission boundary.
 - Do not paste credentials, private keys, personal data, or confidential material into prompts.
 - Remember that repository instructions are guidance, not an access-control mechanism.
 - Review usage and billing controls. Current usage is measured in GitHub AI Credits; older premium-request documentation may still apply to some legacy subscriptions.
+- Check the data-use setting for your plan. GitHub's current policy says that, from April 24, 2026, interactions from individual Free and paid plans may be used to train and improve models unless the user opts out in Copilot settings. Business and Enterprise customer data is not used for model training under the applicable data protection terms.
+- Understand what organization telemetry captures. Activity reports expose usage metadata; optional OpenTelemetry agent monitoring can be configured to capture identity, prompts, responses, commands, tool results, or other content. Enable only the fields needed and send them to an approved destination.
 
 Useful references: [content exclusion](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion), [individual billing](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing), [organization billing](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing), [monitoring AI credit usage](https://docs.github.com/en/copilot/how-tos/manage-and-track-spending/monitor-ai-usage), [individual data-use policies](https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies), [organization activity data](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/review-activity/review-user-activity-data), and [monitoring agent activity](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/monitor-agentic-activity).
 
