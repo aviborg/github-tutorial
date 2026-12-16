@@ -103,8 +103,7 @@ for SBOM attestations and their verification.
 | Workflow artifacts | Files passed between jobs or saved from a run; they expire according to retention settings. They are not a permanent release. |
 | [GitHub Packages](https://docs.github.com/en/packages) | Versioned packages or container images for package managers and registries, with their own access controls. |
 
-This project publishes release assets, not a package. Choose the format your
-users install, and grant package publishing permissions only when needed.
+This project publishes release assets and now also demonstrates a GHCR container image. For the package workflow, access model, publishing and consumption examples, see [12. GitHub Packages](12-packages.md). Choose the format your users install, and grant package publishing permissions only when needed.
 
 ## Environments and deployment history
 
