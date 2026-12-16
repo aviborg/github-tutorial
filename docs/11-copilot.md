@@ -34,6 +34,20 @@ Do not change any files. Point out permissions that may be broader than necessar
 
 Give Copilot context deliberately. Refer to relevant files, selected code, symbols, terminal output, or repository instructions. A more specific question usually produces a more useful answer.
 
+### Context and knowledge sources
+
+Copilot does not necessarily load an entire repository into every prompt. Depending on the surface, you can attach or select a repository and branch, a file, an issue, a pull request, or a Copilot Space. Copilot can retrieve relevant repository content using semantic indexing. It may also use web search when that capability is enabled by the user or administrator.
+
+Use the smallest useful context:
+- Attach a file or selected code when the question is narrow.
+- Select a repository when asking about architecture or how components relate.
+- Include the issue or pull request when asking about a proposed change.
+- Use a Copilot Space to collect a curated set of repositories, files, issues, and notes for a shared topic.
+
+Check the sources and references in the answer. A citation or file link helps you verify where an answer came from; it does not prove that the interpretation is correct.
+
+See [repository indexing](https://docs.github.com/en/copilot/concepts/prompting-and-context/repository-indexing), [asking questions in GitHub](https://docs.github.com/en/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-github), and [Copilot Spaces](https://docs.github.com/en/copilot/concepts/copilot-spaces/about-copilot-spaces).
+
 **Try it:** Open `hello.cpp` and ask Copilot Chat to explain the program. Then ask it to suggest a unit test. Review the suggestion before using it.
 
 Official guides: [Using GitHub Copilot](https://docs.github.com/en/copilot/using-github-copilot) and [Copilot in your IDE](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide).
@@ -172,7 +186,7 @@ Before using Copilot with company code, understand the organization's terms and 
 - Remember that repository instructions are guidance, not an access-control mechanism.
 - Review usage and billing controls. Current usage is measured in GitHub AI Credits; older premium-request documentation may still apply to some legacy subscriptions.
 
-Useful references: [content exclusion](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion), [usage-based billing for individuals](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing), [usage-based billing for organizations](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing), and [monitoring AI credit usage](https://docs.github.com/en/copilot/how-tos/manage-and-track-spending/monitor-ai-usage), and [organization activity data](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/review-activity/review-user-activity-data).
+Useful references: [content exclusion](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion), [individual billing](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing), [organization billing](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing), [monitoring AI credit usage](https://docs.github.com/en/copilot/how-tos/manage-and-track-spending/monitor-ai-usage), [individual data-use policies](https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies), [organization activity data](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/review-activity/review-user-activity-data), and [monitoring agent activity](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/monitor-agentic-activity).
 
 ## Responsible use and verification
 
