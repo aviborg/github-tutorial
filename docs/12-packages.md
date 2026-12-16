@@ -16,14 +16,14 @@ A release may link to a package version, but the release asset and package are s
 
 GitHub Packages supports the following registries and clients:
 
-| Ecosystem | Registry / format | Client |
+| Ecosystem | Registry / endpoint | Client |
 | --- | --- | --- |
-| JavaScript | npm | `npm` |
-| Ruby | RubyGems | `gem` |
-| Java | Apache Maven | `mvn` |
-| Java | Gradle | `gradle` |
-| .NET | NuGet | `dotnet` |
-| Containers | GitHub Container Registry (GHCR), Docker and OCI images | Docker / OCI tools |
+| JavaScript | npm — `https://npm.pkg.github.com` | `npm` |
+| Ruby | RubyGems — `https://rubygems.pkg.github.com/NAMESPACE` | `gem` |
+| Java | Apache Maven — `https://maven.pkg.github.com/OWNER/REPOSITORY` | `mvn` |
+| Java | Gradle — `https://maven.pkg.github.com/OWNER/REPOSITORY` | `gradle` |
+| .NET | NuGet — `https://nuget.pkg.github.com/OWNER/index.json` | `dotnet` |
+| Containers | GitHub Container Registry — `ghcr.io` (Docker and OCI images) | Docker / OCI tools |
 
 See [Introduction to GitHub Packages](https://docs.github.com/en/packages/learn-github-packages/introduction-to-github-packages) and [working with a package registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry) for supported formats, endpoints, and client configuration. Availability can vary by GitHub product; for example, Maven and Gradle registries are not available on GitHub Enterprise Cloud with data residency.
 
@@ -76,7 +76,9 @@ Replace the example digest with the digest reported by the registry. Never copy 
 
 This repository includes a small multi-stage [Dockerfile](../Dockerfile). It compiles `src/hello.cpp` and copies the resulting executable into a small runtime image. The final image runs as a non-root user and includes OCI metadata labels for its source repository, description, and license.
 
-The workflow [`.github/workflows/publish-container.yaml`](../.github/workflows/publish-container.yaml) publishes the image to GHCR:
+The workflow [`.github/workflows/publish-container.yaml`](../.github/workflows/publish-container.yaml) publishes the image to GHCR. A separate [container build check](../.github/workflows/container-check.yaml) builds both platforms on pull requests without publishing anything. The ` .dockerignore` file keeps repository metadata and documentation out of the Docker build context.
+
+The publishing workflow:
 
 - On pushes to `main`, it publishes a `main` tag.
 - On version tags matching `v*.*.*`, it publishes the version tag.
@@ -241,6 +243,16 @@ GitHub Packages billing depends on package visibility, registry, plan, and how t
 
 The published billing documentation currently states that Container registry image storage and bandwidth are free, with at least one month's notice before a policy change. Do not assume that this applies to every GitHub Packages registry or will remain unchanged forever.
 
+For private packages, the current included monthly allowances are:
+
+| Plan | Storage | Data transfer |
+| --- | ---: | ---: |
+| GitHub Free / Free for organizations | 500 MB | 1 GB |
+| GitHub Pro / Team | 2 GB | 10 GB |
+| GitHub Enterprise Cloud | 50 GB | 100 GB |
+
+These are plan allowances, not a promise that every registry is free. Package storage shares the allowance with GitHub Actions artifacts. Additional private-package storage and data transfer can be billed; check the current billing page and configure budgets.
+
 Downloads performed by GitHub Actions using `GITHUB_TOKEN` are treated differently from downloads authenticated with a personal access token. Check the current billing page and account budgets before publishing large images or designing high-volume distribution.
 
 See [GitHub Packages billing](https://docs.github.com/en/billing/concepts/product-billing/github-packages) and [usage included with each plan](https://docs.github.com/en/billing/reference/product-usage-included).
@@ -266,7 +278,7 @@ gh attestation verify \
   --repo aviborg/github-tutorial
 ```
 
-Verify against the repository and workflow you actually trust. A valid attestation says that the identified workflow produced or attested the subject; it does not prove the source code, dependencies, build environment, or workflow itself is safe. Protect workflow files, pin third-party Actions to reviewed commit SHAs, restrict token permissions, and review the resulting SBOM and provenance.
+Verify against the repository and workflow you actually trust. A valid attestation says that the identified workflow produced or attested the subject; it does not prove the source code, dependencies, build environment, or workflow itself is safe. Protect workflow files, pin third-party Actions to reviewed commit SHAs, restrict token permissions, and review the resulting SBOM and provenance. The example uses major-version tags for readability; pin every third-party Action to a reviewed full commit SHA in a production workflow, and use Dependabot to propose updates.
 
 See [artifact attestations](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations), [verifying container image attestations](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations#verifying-artifact-attestations), and [Docker Buildx provenance and SBOM](https://docs.docker.com/build/metadata/attestations/).
 
