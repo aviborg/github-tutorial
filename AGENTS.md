@@ -7,6 +7,7 @@ This repository is a tutorial on GitHub. It is both the explanation (`docs/`) an
 - `hello.cpp`: the Hello World program, built by the workflows.
 - `tests/test.sh <exe>`: checks the program's output.
 - `.github/workflows/`: Actions; `.github/actions/build-hello/`: composite action.
+- `scripts/report.sh`: Markdown report of issues, pull requests and workflow runs (`gh` and `jq`).
 - `docs/`: tutorial chapters, published with GitHub Pages (Jekyll).
 - `.github/labels.yml`: the label list.
 

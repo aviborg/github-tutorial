@@ -13,6 +13,8 @@ Dependabot alerts and security updates are enabled in the settings.
 
 ## Insights
 **Insights** shows Pulse, contributors, traffic, the dependency graph, forks and community standards.
+See [chapter 10](10-data-and-auditability.md) for what each graph shows, how long data is kept, the audit log,
+the APIs and a report script.
 
 ## Notifications
 **Watch** a repository to follow it, **Star** it to bookmark it. Mention people with `@username`.

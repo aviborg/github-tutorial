@@ -15,6 +15,7 @@ on a **runner**. A step runs a command or uses an **action**.
 | `labeler.yaml` | pull request | Automating pull requests (why not `pull_request_target`?) |
 | `stale.yaml` | schedule, button | Housekeeping |
 | `pages.yaml` | push to `docs/`, button | Deploying to an environment |
+| `report.yaml` | button, weekly | Read-only permissions, job summary, calling the API |
 | `labels.yaml` | push to `labels.yml`, button | Keeping labels in a file |
 | `copilot-setup-steps.yml` | button, changes to itself | Preparing the Copilot cloud agent |
 

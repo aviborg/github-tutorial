@@ -12,6 +12,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 - Docs corrected after the macOS runners were removed and the repository was renamed.
 
 ### Added
+- Chapter 10 on GitHub data, insights and auditability, with `scripts/report.sh` and a `report.yaml` workflow.
 - Add a manually triggered, environment-gated deployment simulation.
 - AI agent configuration: `AGENTS.md`, `CLAUDE.md`, Copilot instructions and agent, three skills.
 - More labels, defined in `.github/labels.yml` and synced by a workflow.

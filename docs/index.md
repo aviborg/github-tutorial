@@ -25,3 +25,4 @@ then continue with the chapters:
 | [7. Markdown](07-markdown.md) | All | GitHub Flavored Markdown |
 | [8. Tools](08-tools.md) | All | GitHub CLI, search, shortcuts, API |
 | [9. AI agents and labels](09-ai-agents.md) | All | AGENTS.md, skills, custom agents, label management |
+| [10. Data, insights and auditability](10-data-and-auditability.md) | Monitor | Insights, audit log, APIs and rate limits, webhooks, a report script |
