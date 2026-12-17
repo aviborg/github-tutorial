@@ -5,7 +5,7 @@
 git clone https://github.com/aviborg/github-tutorial.git
 cd github-tutorial
 git switch -c 12-greet-by-name
-git add hello.cpp
+git add src/hello.cpp
 git commit -m "Greet the user by name"
 git push -u origin 12-greet-by-name
 ```
