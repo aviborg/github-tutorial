@@ -48,8 +48,8 @@ This repository's chooser and working examples are in
         required: true
   ```
 - **Template chooser:** `.github/ISSUE_TEMPLATE/config.yml` controls whether blank issues are available
-  and can link to help sites with `contact_links`. Here, `blank_issues_enabled: true` allows a blank issue
-  as well as the forms. To edit templates in the browser, use **Settings → Features → Issues → Set up
+  and can link to help sites with `contact_links`. Here, `blank_issues_enabled: true` allows a blank
+  issue as well as the forms. To edit templates in the browser, use **Settings → Features → Issues → Set up
   templates**. A maintainer can also edit the YAML files directly; changes appear after they reach the
   default branch. A template's default project requires the person submitting it to have write access to
   that project.
@@ -157,3 +157,10 @@ Use the Wiki for free-form documentation in its own git repository: `<repository
    compare the project view with the repository's milestone.
 5. Make a branch from the issue and open a pull request. Put `Closes #<issue-number>` in its description.
    Merge it into the default branch to close the issue automatically.
+
+## Project lifecycle plans
+
+The [project plans](plan/index.md) explain how the example is developed, how its files and releases are
+controlled, and how changes are verified. See the [SDP](plan/software-development-plan.md),
+[SCMP](plan/software-configuration-management-plan.md), and
+[SVP](plan/software-verification-plan.md).

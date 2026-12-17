@@ -29,3 +29,13 @@ then continue with the chapters:
 | [11. GitHub Copilot](11-copilot.md) | Code, Build, Test | Chat, completions, agent mode, cloud coding agent, code review and customization |
 | [12. GitHub Packages](12-packages.md) | Release, Deploy | Package registries, GHCR, multi-platform images, permissions, publishing and provenance |
 | [13. GitHub Projects](13-projects.md) | Plan, Monitor | Project fields, views, workflows, roadmaps, insights, templates and GraphQL API |
+
+## Project lifecycle plans
+
+The repository also maintains a lightweight set of plans for its own example software:
+
+- [Software Development Plan](plan/software-development-plan.md) — development lifecycle, roles and practices.
+- [Software Configuration Management Plan](plan/software-configuration-management-plan.md) — source, change, baseline and release control.
+- [Software Verification Plan](plan/software-verification-plan.md) — reviews, builds, tests and verification records.
+
+These plans describe the tutorial's small C++ example and GitHub workflow. They are not certification plans and make no claim of production avionics or DO-178 compliance.

@@ -35,3 +35,9 @@ those runners may be unavailable.
 
 ## When it fails
 Open the run under **Actions**, read the log of the red step and use **Re-run failed jobs**.
+
+## Project lifecycle plans
+
+The [SVP](plan/software-verification-plan.md) describes the example's functional test, build matrix,
+CodeQL analysis, dependency review, documentation build and release checks. The [SDP](plan/software-development-plan.md)
+explains when these checks run in the development lifecycle.

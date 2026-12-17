@@ -11,7 +11,7 @@ Afterwards, continue with the [GitHub feature tour](index.md).
 3. Click **Create repository**
 
 ## Create the first source file (Code)
-1. Add file -> +Create new file -> hello.cpp
+1. Add file -> +Create new file -> src/hello.cpp
 
    ```cpp
    #include <iostream>
@@ -45,7 +45,7 @@ Afterwards, continue with the [GitHub feature tour](index.md).
            uses: actions/checkout@v4
          - name: Build the files
            run: |
-             g++ ${{ matrix.flags }} hello.cpp -o hello${{ matrix.ext }}
+             g++ ${{ matrix.flags }} src/hello.cpp -o hello${{ matrix.ext }}
          - uses: actions/upload-artifact@v4
            with:
              name: ${{ matrix.os }}-executable

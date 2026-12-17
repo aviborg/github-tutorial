@@ -169,3 +169,11 @@ new patch version, then bring the fix back to the main development branch.
 A **release train** instead collects reviewed changes for scheduled releases;
 unfinished changes wait for the next train. Automate builds, tests, notes and
 publishing, but keep review, version ownership and rollback decisions explicit.
+
+
+## Project lifecycle plans
+
+The [SCMP](plan/software-configuration-management-plan.md) describes how tags, commits, releases and
+assets identify controlled versions of the example. The [SVP](plan/software-verification-plan.md)
+describes the checks and records used before integration and release. See the [plan index](plan/index.md)
+for the complete set.

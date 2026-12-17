@@ -5,7 +5,7 @@
 git clone https://github.com/aviborg/github-tutorial.git
 cd github-tutorial
 git switch -c 12-greet-by-name
-git add hello.cpp
+git add src/hello.cpp
 git commit -m "Greet the user by name"
 git push -u origin 12-greet-by-name
 ```
@@ -43,3 +43,9 @@ Use **History** and **Blame** on a file to see who changed what, and why.
 ## Gists and templates
 [Gists](https://gist.github.com) share single snippets. A **template repository** (see Settings) lets others
 start a new repository from this one.
+
+## Project lifecycle plans
+
+The [SCMP](plan/software-configuration-management-plan.md) describes how branches, commits, pull requests,
+reviews, tags and releases control the repository's configuration items. The [SDP](plan/software-development-plan.md)
+describes the development workflow; the [SVP](plan/software-verification-plan.md) describes review and verification.
