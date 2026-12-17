@@ -15,7 +15,7 @@ The repository has two related outputs:
 
 The example software is deliberately simple. The current program is `src/hello.cpp`; it writes the literal text `Hello World!` to standard output and returns zero. It uses the C++ standard library and has no project-specific third-party runtime dependency.
 
-This plan does not define a production avionics development process. The repository is a tutorial and mock-up. No certification, safety, security assurance, or regulatory compliance claim is made by following this plan.
+The repository is a tutorial and mock-up. This plan describes the development practices used for the example software and its supporting documentation.
 
 ### 2.1 In scope
 
@@ -29,7 +29,6 @@ This plan does not define a production avionics development process. The reposit
 
 - Production deployment of the example as a service.
 - Hardware, embedded targets or real-time behavior.
-- Formal safety assessment, certification evidence or independent certification authority.
 - A formal requirements-management, risk-management or quality-management system.
 
 ## 3. Lifecycle and development approach
