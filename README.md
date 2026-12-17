@@ -6,6 +6,30 @@ To take part, see [CONTRIBUTING.md](https://github.com/aviborg/github-tutorial?t
 
 ![devops-loop](https://github.com/user-attachments/assets/a1ab7fdc-2dc6-4b83-ab5f-7d0520d5a630)
 
+## Start here: fork this repository
+
+**The best way to use this repository is to fork it and explore your own copy.** GitHub is learned by doing.
+In your fork you can open issues, create branches and pull requests, run the workflows, change settings and
+publish the site, without affecting anyone else.
+
+1. Click **Fork** at the top right of this page, then **Create fork**.
+2. Switch on what a fork starts without:
+   - **Actions:** open the **Actions** tab and click **I understand my workflows, go ahead and enable them**.
+     Scheduled workflows (stale issues, weekly report, CodeQL) stay off until you enable them.
+   - **Issues:** **Settings → General → Features → Issues**. Tick **Discussions** too if you want to try them.
+   - **Pages:** **Settings → Pages → Source: GitHub Actions**, then **Actions → Pages → Run workflow**.
+     Your site appears at `https://<your-username>.github.io/github-tutorial/`.
+3. Replace `aviborg` with your own username where it appears:
+   - `.github/CODEOWNERS`, otherwise no reviewers are requested on your pull requests.
+   - The build badge above, and the commands and links in the chapters
+     (`aviborg/github-tutorial` becomes `<your-username>/github-tutorial`).
+4. Explore. Open an issue, create a branch and send a pull request. When you open the pull request, change the
+   **base repository** to your own fork, so you practise on your copy and not on the original.
+
+Workflows that publish something, such as the container image or a release, publish to *your* account.
+To get later changes from this repository, click **Sync fork** on your fork's main page. To send a fix back,
+open a pull request to the original; see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## What is this?
 
 This repository is a hands-on tour of **GitHub's features**, organised along the eight stages of the
@@ -48,8 +72,9 @@ The [project lifecycle plans](docs/plan/index.md) describe how this repository's
 
 ## How to use it
 
-1. Read a chapter on the [website](https://aviborg.github.io/github-tutorial/).
-2. Open the files it mentions in this repository.
-3. Try it yourself: open an issue, start a branch, send a pull request and watch the checks run.
+1. [Fork the repository](#start-here-fork-this-repository).
+2. Read a chapter on the [website](https://aviborg.github.io/github-tutorial/), or on your own copy once you have published it.
+3. Open the files it mentions in your fork.
+4. Try it yourself: open an issue, start a branch, send a pull request and watch the checks run.
 
 To take part, see [CONTRIBUTING.md](CONTRIBUTING.md). Questions are welcome; see [SUPPORT.md](SUPPORT.md).
