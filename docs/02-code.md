@@ -14,8 +14,8 @@ You can also create a branch from an issue with **Create a branch** in its side 
 ## Forks
 
 A fork gives you a sandbox where you can push branches and open pull requests without write access to
-the original repository. Click **Fork**, then **Create fork** on GitHub. For the setup checklist and
-workflow cautions, see [Start here: fork this repository](../README.md#start-here-fork-this-repository).
+the original repository. Click **Fork**, then **Create fork** on GitHub. The repository README has the
+fork setup checklist and explains which workflows have side effects.
 
 To keep your fork current, use **Sync fork → Update branch** on GitHub, or fetch and merge the upstream
 `main` branch locally. To contribute a fix back, open a pull request from your fork to
