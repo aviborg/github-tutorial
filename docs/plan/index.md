@@ -2,7 +2,7 @@
 
 This directory contains three lightweight plans for the example software and the way it is maintained in this repository. Together they describe how work is developed, how repository contents are controlled, and how changes are verified.
 
-These are project-level working documents for a small educational C++ project. They are not certification plans, do not claim compliance with an avionics standard, and are not intended to describe a production airborne system.
+These are project-level working documents for the small educational C++ project in this repository.
 
 ## The three plans
 
