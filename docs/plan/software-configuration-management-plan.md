@@ -4,7 +4,7 @@
 
 This plan describes how the source code, tests, documentation, automation and releases of the GitHub DevOps Tutorial example are identified and controlled.
 
-The repository uses Git and GitHub as its configuration-management system. This plan documents the practical controls used by this small tutorial project; it does not establish a formal industrial configuration-management organization or claim compliance with a certification standard.
+The repository uses Git and GitHub as its configuration-management system. This plan documents the practical controls used by this small tutorial project.
 
 ## 2. Scope
 
