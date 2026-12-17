@@ -96,6 +96,8 @@ level. Add issues and pull requests from one or more repositories, then group an
 such as status, assignee, or milestone. A project item can also be a draft issue when you are still
 planning and do not need a repository issue yet. People need access to the project to add or edit items.
 For project charts and reporting, see [chapter 10](10-data-and-auditability.md#project-charts-and-reporting).
+For a complete walkthrough of fields, views, workflows, insights, templates, permissions, and automation,
+see [chapter 13: GitHub Projects](13-projects.md).
 
 ## Discussions
 
@@ -151,5 +153,7 @@ Use the Wiki for free-form documentation in its own git repository: `<repository
    that the form sets its `feature` type and `enhancement` label.
 2. Set yourself as the assignee. Add a milestone and, if you have access to one, a project.
 3. Use **Create sub-issue** to split the work into two smaller issues.
-4. Make a branch from the issue and open a pull request. Put `Closes #<issue-number>` in its description.
+4. If you have access to a project, add the issue to table and board views. Add a Priority field and
+   compare the project view with the repository's milestone.
+5. Make a branch from the issue and open a pull request. Put `Closes #<issue-number>` in its description.
    Merge it into the default branch to close the issue automatically.

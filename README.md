@@ -25,7 +25,7 @@ It works in two ways:
 
 | Stage | What you do | GitHub features shown | Chapter |
 | --- | --- | --- | --- |
-| **Plan** | Decide what to build and track the work | Issues and issue forms, labels, milestones, Projects, Discussions, Wiki | [1. Plan](docs/01-plan.md) |
+| **Plan** | Decide what to build and track the work | Issues and issue forms, labels, milestones, Projects, Discussions, Wiki | [1. Plan](docs/01-plan.md), [13. Projects](docs/13-projects.md) |
 | **Code** | Write and review the change | Branches, commits, pull requests, reviews, CODEOWNERS, forks, Codespaces | [2. Code](docs/02-code.md) |
 | **Build** | Turn the code into something runnable | GitHub Actions workflows, matrix builds, artifacts, reusable workflows, composite actions | [3. Build and test](docs/03-build-test.md) |
 | **Test** | Check that it works before it ships | Jobs that depend on each other, CodeQL code scanning, dependency review | [3. Build and test](docs/03-build-test.md) |
@@ -41,7 +41,8 @@ Extra chapters apply to every stage:
 [9. AI agents and labels](docs/09-ai-agents.md),
 [10. Data, insights and auditability](docs/10-data-and-auditability.md),
 [11. GitHub Copilot](docs/11-copilot.md) (chat, completions, agents, code review and customization),
-[12. GitHub Packages](docs/12-packages.md) (package registries, GHCR, multi-platform images and secure publishing).
+[12. GitHub Packages](docs/12-packages.md) (package registries, GHCR, multi-platform images and secure publishing),
+[13. GitHub Projects](docs/13-projects.md) (fields, views, workflows, roadmaps, insights and GraphQL automation).
 
 ## How to use it
 
