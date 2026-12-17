@@ -6,8 +6,6 @@ This plan describes how changes to the tutorial's example software and supportin
 
 Verification is practical and lightweight: review the change, compile the C++ program, execute the output check, inspect automated analysis, and verify documentation changes. The plan records the current automated checks and defines sensible acceptance criteria for this example.
 
-This is not a certification verification plan. The project is a small mock-up and makes no claim of DO-178 compliance, production avionics suitability, or independent verification independence.
-
 ## 2. Verification scope and objectives
 
 Verification covers:
