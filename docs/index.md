@@ -16,7 +16,7 @@ then continue with the chapters:
 | Chapter | Stage | Covers |
 | --- | --- | --- |
 | [0. Walkthrough](00-walkthrough.md) | Plan, Code, Build | Create a repository, add code and a workflow in the browser |
-| [1. Plan](01-plan.md) | Plan | Issues, labels, milestones, Projects, Discussions, Wiki |
+| [1. Plan](01-plan.md) | Plan | Issue types and forms, metadata, sub-issues, dependencies, Projects, Discussions, Wiki |
 | [2. Code](02-code.md) | Code | Branches, commits, pull requests, reviews, forks, Codespaces |
 | [3. Build and test](03-build-test.md) | Build, Test | GitHub Actions |
 | [4. Release and deploy](04-release-deploy.md) | Release, Deploy | Tags, releases, packages, environments, Pages |

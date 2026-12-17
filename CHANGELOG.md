@@ -5,6 +5,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Changed
+- Expand the Plan chapter into a practical guide to issue types, forms, triage, relationships, and the issue lifecycle.
 - Expand the release and deployment guide; prerelease tags now create draft prereleases for review.
 - Move the Hello World source file to `src/hello.cpp` and update build and CodeQL workflows to use its new location.
 - README now explains that the site showcases GitHub features along the eight DevOps stages.
