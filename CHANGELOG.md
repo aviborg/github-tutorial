@@ -13,6 +13,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 - Docs corrected after the macOS runners were removed and the repository was renamed.
 
 ### Added
+- Lightweight Software Development, Software Configuration Management and Software Verification plans under `docs/plan/`, describing the current tutorial example and repository workflow.
 - Chapter 13 on GitHub Projects, covering fields, views, workflows, roadmaps, insights, templates, permissions and GraphQL automation.
 - Chapter 12 on GitHub Packages and GHCR, with multi-platform publishing, consuming workflows, permissions, billing, lifecycle management, SBOMs and attestations.
 - Dockerfile, .dockerignore, and GitHub Actions workflows to validate, publish and consume a multi-platform GHCR image.
