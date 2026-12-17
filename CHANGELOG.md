@@ -5,6 +5,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Changed
+- README now recommends forking the repository first and explains fork setup, workflow side effects, upstream links and synchronization.
+- GitHub CLI examples explain how to target a fork instead of the upstream repository.
 - Expand the Plan chapter into a practical guide to issue types, forms, triage, relationships, and the issue lifecycle.
 - Expand the release and deployment guide; prerelease tags now create draft prereleases for review.
 - Move the Hello World source file to `src/hello.cpp` and update build and CodeQL workflows to use its new location.
