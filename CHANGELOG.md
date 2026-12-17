@@ -5,6 +5,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Changed
+- README recommends forking the repository first, with a checklist of what to switch on in a fork; the Forks section of chapter 2 is expanded.
 - Expand the Plan chapter into a practical guide to issue types, forms, triage, relationships, and the issue lifecycle.
 - Expand the release and deployment guide; prerelease tags now create draft prereleases for review.
 - Move the Hello World source file to `src/hello.cpp` and update build and CodeQL workflows to use its new location.

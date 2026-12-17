@@ -12,7 +12,17 @@ git push -u origin 12-greet-by-name
 You can also create a branch from an issue with **Create a branch** in its side bar.
 
 ## Forks
-Without write access, **Fork** the repository, push to your fork and open a pull request from there.
+A **fork** is your own copy of a repository. Without write access, **Fork** the repository, push to your fork and
+open a pull request from there.
+
+This tutorial is best used from a fork, because there you can try every feature yourself. The steps, and what to
+switch on in a fork, are in the README under
+[Start here: fork this repository](https://github.com/aviborg/github-tutorial#start-here-fork-this-repository).
+
+- **Keep it up to date:** click **Sync fork** on your fork's main page, or run `gh repo sync`.
+- **Practise safely:** when you open a pull request from a branch in your fork, the **base repository** is the
+  original by default. Choose your own fork to practise without sending anything to the original.
+- **Send a fix back:** open the pull request against the original repository. See `CONTRIBUTING.md`.
 
 ## Pull requests
 - The description is pre-filled from `.github/pull_request_template.md`.
