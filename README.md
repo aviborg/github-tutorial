@@ -1,8 +1,8 @@
 # github DevOps Tutorial
-[![Build](https://github.com/aviborg/github-tutorial/actions/workflows/build.yaml/badge.svg)](https://github.com/aviborg/github-tutorial/actions/workflows/build.yaml)
+[![Upstream build](https://github.com/aviborg/github-tutorial/actions/workflows/build.yaml/badge.svg)](https://github.com/aviborg/github-tutorial/actions/workflows/build.yaml)
 
-A repo to explore the features of github, start by visiting [https://aviborg.github.io/github-tutorial/](https://aviborg.github.io/github-tutorial/)
-To take part, see [CONTRIBUTING.md](https://github.com/aviborg/github-tutorial?tab=contributing-ov-file#contributing).
+A repo to explore the features of GitHub. Start with the [tutorial website](https://aviborg.github.io/github-tutorial/).
+To take part, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ![devops-loop](https://github.com/user-attachments/assets/a1ab7fdc-2dc6-4b83-ab5f-7d0520d5a630)
 
@@ -20,6 +20,71 @@ It works in two ways:
 - **The repository itself is the example.** Wherever possible a feature is really used here, so you can open
   the file, read how it is set up and see it working in the Issues, Pull requests and Actions tabs.
   Features that need a setting or a paid plan are explained in the chapters instead.
+
+## Start here: fork this repository
+
+**The best way to explore the tutorial is to create your own fork.** The original repository is a read-only
+example for most visitors. In your fork you have a separate sandbox where you can create issues, branches
+and pull requests, experiment with settings, and run workflows without changing the original project.
+
+1. Click **Fork** near the top-right of this repository.
+2. On the **Create a new fork** page, choose your owner and repository name, then click **Create fork**.
+3. Open your new fork and use that copy for the exercises. You can also clone it locally with GitHub Desktop
+   or `gh repo clone OWNER/REPOSITORY`.
+
+GitHub's guide: [Fork a repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo).
+
+### Set up your fork
+
+Forks start with some repository features and workflows disabled. Configure the features you want to practise:
+
+- **Actions:** open the **Actions** tab and choose **I understand my workflows, go ahead and enable them**.
+  Read the workflow notes below before enabling them.
+- **Issues and Discussions:** open **Settings → General → Features** and enable **Issues** and, if wanted,
+  **Discussions**.
+- **Pages:** to publish your own copy of the tutorial site, open **Settings → Pages** and set
+  **Build and deployment → Source** to **GitHub Actions**. The Pages workflow deploys changes to `docs/`
+  on your fork's default branch; the site URL will belong to your fork's owner.
+- **Rulesets:** rulesets and other settings on the original repository are not copied as active settings
+  into your fork. See [6. Settings](docs/06-settings.md) for the settings you can configure yourself.
+
+### Before enabling or running workflows
+
+Review the files in `.github/workflows/` and decide which automation you want in your sandbox:
+
+- **Build, pull-request checks and CodeQL** are useful for trying the normal development workflow.
+- **Publish container** (`publish-container.yaml`) publishes an image to GHCR on pushes to `main` and version tags.
+  In a fork it publishes under your own `ghcr.io/OWNER/REPOSITORY` namespace. Disable this workflow if you do
+  not want to publish a package from your fork.
+- **Release** (`release.yaml`) creates a GitHub Release when you push a tag matching `v*.*.*`. Do not push
+  version tags unless you intend to create a release in your fork.
+- **Stale** (`stale.yaml`) can label and close inactive issues and pull requests. Do not manually run it
+  unless you want that behavior in your fork.
+- **Repository report** (`report.yaml`) is read-only and creates a weekly report; it does not change issues.
+  Scheduled workflows are disabled by default in public forks. Leave scheduled workflows disabled unless
+  you specifically want them.
+
+GitHub does not copy secrets from the original repository into your fork. For pull requests from forks,
+secrets are not passed to workflows and the `GITHUB_TOKEN` has read-only permissions. See
+[workflow events and fork restrictions](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#workflows-in-forked-repositories).
+
+### Keep your fork in sync
+
+Use **Sync fork → Update branch** on your fork's GitHub page to bring in changes from the original repository.
+If you make a fix that should go back to the tutorial, create a branch in your fork and open a pull request
+targeting `aviborg/github-tutorial`'s `main` branch. The [fork workflow in chapter 2](docs/02-code.md#forks)
+covers the Git steps.
+
+### Links and badges in a fork
+
+The build badge and tutorial website link near the top of this README deliberately point to the **original**
+`aviborg/github-tutorial` repository and its published site. They show the upstream project's status and
+documentation, not your fork's. Use the **Actions** tab in your fork to see its workflow runs; after setting
+up Pages, use the URL shown under **Settings → Pages** for your own site.
+
+Some GitHub CLI examples also use the upstream repository as their example target. When running those
+commands against your fork, replace `aviborg/github-tutorial` with your own `OWNER/REPOSITORY`.
+Internal documentation links are relative and will open the corresponding files in your fork.
 
 ## The DevOps stages and the GitHub features that support them
 
@@ -48,8 +113,9 @@ The [project lifecycle plans](docs/plan/index.md) describe how this repository's
 
 ## How to use it
 
-1. Read a chapter on the [website](https://aviborg.github.io/github-tutorial/).
-2. Open the files it mentions in this repository.
-3. Try it yourself: open an issue, start a branch, send a pull request and watch the checks run.
+1. **Fork this repository** and configure the features you want to explore (see [Start here](#start-here-fork-this-repository)).
+2. Read a chapter on the [tutorial website](https://aviborg.github.io/github-tutorial/).
+3. Open the files it mentions in your fork.
+4. Try it yourself: open an issue, start a branch, send a pull request and watch the checks run.
 
-To take part, see [CONTRIBUTING.md](CONTRIBUTING.md). Questions are welcome; see [SUPPORT.md](SUPPORT.md).
+To take part in the original project, see [CONTRIBUTING.md](CONTRIBUTING.md). Questions are welcome; see [SUPPORT.md](SUPPORT.md).
