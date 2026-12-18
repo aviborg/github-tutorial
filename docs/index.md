@@ -38,4 +38,4 @@ The repository also maintains a lightweight set of plans for its own example sof
 - [Software Configuration Management Plan](plan/software-configuration-management-plan.md) — source, change, baseline and release control.
 - [Software Verification Plan](plan/software-verification-plan.md) — reviews, builds, tests and verification records.
 
-These plans describe the tutorial's small C++ example and GitHub workflow. They are not certification plans and make no claim of production avionics or DO-178 compliance.
+These plans describe the tutorial's small C++ example and GitHub workflow.
