@@ -66,7 +66,9 @@ Extra chapters apply to every stage:
 [10. Data, insights and auditability](docs/10-data-and-auditability.md),
 [11. GitHub Copilot](docs/11-copilot.md) (chat, completions, agents, code review and customization),
 [12. GitHub Packages](docs/12-packages.md) (package registries, GHCR, multi-platform images and secure publishing),
-[13. GitHub Projects](docs/13-projects.md) (fields, views, workflows, roadmaps, insights and GraphQL automation).
+[13. GitHub Projects](docs/13-projects.md) (fields, views, workflows, roadmaps, insights and GraphQL automation),
+[14. Contribute and maintain](docs/14-contribute-maintain.md) (the contributor journey, reviews,
+governance and community health).
 
 The [project lifecycle plans](docs/plan/index.md) describe how this repository's example software is developed, configured and verified.
 
