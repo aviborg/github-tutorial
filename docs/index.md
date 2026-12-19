@@ -29,6 +29,7 @@ then continue with the chapters:
 | [11. GitHub Copilot](11-copilot.md) | Code, Build, Test | Chat, completions, agent mode, cloud coding agent, code review and customization |
 | [12. GitHub Packages](12-packages.md) | Release, Deploy | Package registries, GHCR, multi-platform images, permissions, publishing and provenance |
 | [13. GitHub Projects](13-projects.md) | Plan, Monitor | Project fields, views, workflows, roadmaps, insights, templates and GraphQL API |
+| [14. Contribute and maintain](14-contribute-maintain.md) | All | Contributor journey, CODEOWNERS, reviews, branch rules, governance and community health |
 
 ## Project lifecycle plans
 

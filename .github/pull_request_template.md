@@ -2,7 +2,7 @@
 
 <!-- A short description -->
 
-Closes #<issue-number>
+<!-- If this PR closes an issue, replace this comment with a line such as `Closes #123`. -->
 
 ## How was it tested?
 
