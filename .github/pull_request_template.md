@@ -2,7 +2,7 @@
 
 <!-- A short description -->
 
-Closes #
+Closes #<issue-number>
 
 ## How was it tested?
 
