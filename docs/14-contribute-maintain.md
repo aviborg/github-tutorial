@@ -113,8 +113,10 @@ Maintainers keep the next step visible. Search for duplicates, ask for missing d
 [`.github/labels.yml`](../.github/labels.yml), and assign someone only when they have agreed to take the work.
 Use **good first issue** for a small, well-scoped task with enough context for a newcomer. Use **help wanted**
 when extra help is needed, and say what kind of help would be useful. Thank contributors, explain decisions,
-and point to the next task when a change is not accepted. Follow the [Code of Conduct](../CODE_OF_CONDUCT.md)
-when moderating.
+and point to the next task when a change is not accepted. Maintainers set priorities, review and merge work
+under the published policy, and moderate the community. Record important decisions in the related issue or
+discussion so contributors can understand the reasoning. Follow the
+[Code of Conduct](../CODE_OF_CONDUCT.md) when moderating.
 
 Use the [issue forms](../.github/ISSUE_TEMPLATE/) to collect details and the pull request template to ask
 about tests and documentation. Direct broad questions to [Discussions](01-plan.md#discussions); report
@@ -126,8 +128,9 @@ community files, contributor activity, and onboarding friction. On a profile, th
 summarizes qualifying activity. Open **Profile picture → Your profile → Contributions settings** to choose
 whether to show private contributions without revealing private repository names. The graph is a useful
 personal record, not a measure of a person's skill or the health of a project. Counts do not show whether
-new contributors get timely, respectful answers. Use activity as a prompt to ask what help is needed, not
-as a target to optimize.
+new contributors get timely, respectful answers. A team can also review time to first response, time to
+first review, unanswered issues, and how often first-time contributors return. These measures may need
+manual review; use trends to remove obstacles, not to rank people or set contribution quotas.
 
 ## Try it
 
