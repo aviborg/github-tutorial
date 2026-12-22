@@ -1,0 +1,14 @@
+name: Self-hosted runner lab
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  lab:
+    runs-on: [self-hosted, linux, x64]
+    timeout-minutes: 5
+    steps:
+      - name: Confirm the isolated runner is available
+        run: echo "This job ran on the tutorial lab runner."
