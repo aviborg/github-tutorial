@@ -48,7 +48,7 @@ Check the sources and references in the answer. A citation or file link helps yo
 
 See [repository indexing](https://docs.github.com/en/copilot/concepts/prompting-and-context/repository-indexing), [asking questions in GitHub](https://docs.github.com/en/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-github), and [Copilot Spaces](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces).
 
-**Try it:** Open `hello.cpp` and ask Copilot Chat to explain the program. Then ask it to suggest a unit test. Review the suggestion before using it.
+**Try it:** Open `src/hello.cpp` and ask Copilot Chat to explain the program. Then ask it to suggest a unit test. Review the suggestion before using it.
 
 Official guides: [Using GitHub Copilot](https://docs.github.com/en/copilot/using-github-copilot) and [Copilot in your IDE](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide).
 
