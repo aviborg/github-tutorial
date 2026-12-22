@@ -1,7 +1,7 @@
 # Instructions for AI agents
 
 This repository is a tutorial on GitHub. It is both the explanation (`docs/`) and the working example
-(`.github/`, `hello.cpp`). Keep the two in agreement.
+(`.github/`, `src/hello.cpp`). Keep the two in agreement.
 
 ## Layout
 - `hello.cpp`: the Hello World program, built by the workflows.
