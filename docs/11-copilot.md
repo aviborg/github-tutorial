@@ -67,7 +67,7 @@ A safe workflow is:
 
 Agent mode may have access to tools, files, terminals, and external services. Treat tool access as a security boundary: do not approve commands that expose secrets, delete important data, or make changes outside the task.
 
-**Try it:** Ask agent mode to add a small test for `hello.cpp`. Ask it to explain its plan first, then inspect the diff and run the repository's test script.
+**Try it:** Ask agent mode to add a small test for `src/hello.cpp`. Ask it to explain its plan first, then inspect the diff and run the repository's test script.
 
 See [Using agent mode](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode).
 
