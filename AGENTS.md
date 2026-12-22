@@ -4,7 +4,7 @@ This repository is a tutorial on GitHub. It is both the explanation (`docs/`) an
 (`.github/`, `src/hello.cpp`). Keep the two in agreement.
 
 ## Layout
-- `hello.cpp`: the Hello World program, built by the workflows.
+- `src/hello.cpp`: the Hello World program, built by the workflows.
 - `tests/test.sh <exe>`: checks the program's output.
 - `.github/workflows/`: Actions; `.github/actions/build-hello/`: composite action.
 - `scripts/report.sh`: Markdown report of issues, pull requests and workflow runs (`gh` and `jq`).
