@@ -145,8 +145,8 @@ Path-specific instructions use files ending in `.instructions.md` under `.github
 applyTo: "docs/**/*.md"
 ---
 
-Write for beginners. Use short sentences, explain GitHub terminology,
-and include a practical step when documenting a feature.
+Prefer practical steps and links to working examples in this repository.
+Keep product availability and preview-status claims qualified and link to current official documentation.
 ```
 
 The example is in [`.github/instructions/docs.instructions.md`](../.github/instructions/docs.instructions.md).
