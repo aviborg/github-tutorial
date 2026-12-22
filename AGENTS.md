@@ -13,7 +13,7 @@ This repository is a tutorial on GitHub. It is both the explanation (`docs/`) an
 
 ## Commands
 ```bash
-g++ hello.cpp -o hello && bash tests/test.sh ./hello
+g++ src/hello.cpp -o hello && bash tests/test.sh ./hello
 actionlint                       # lint workflows
 ```
 
