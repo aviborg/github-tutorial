@@ -48,7 +48,7 @@ Check the sources and references in the answer. A citation or file link helps yo
 
 See [repository indexing](https://docs.github.com/en/copilot/concepts/prompting-and-context/repository-indexing), [asking questions in GitHub](https://docs.github.com/en/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-github), and [Copilot Spaces](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces).
 
-**Try it:** Open `hello.cpp` and ask Copilot Chat to explain the program. Then ask it to suggest a unit test. Review the suggestion before using it.
+**Try it:** Open `src/hello.cpp` and ask Copilot Chat to explain the program. Then ask it to suggest a unit test. Review the suggestion before using it.
 
 Official guides: [Using GitHub Copilot](https://docs.github.com/en/copilot/using-github-copilot) and [Copilot in your IDE](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide).
 
@@ -67,7 +67,7 @@ A safe workflow is:
 
 Agent mode may have access to tools, files, terminals, and external services. Treat tool access as a security boundary: do not approve commands that expose secrets, delete important data, or make changes outside the task.
 
-**Try it:** Ask agent mode to add a small test for `hello.cpp`. Ask it to explain its plan first, then inspect the diff and run the repository's test script.
+**Try it:** Ask agent mode to add a small test for `src/hello.cpp`. Ask it to explain its plan first, then inspect the diff and run the repository's test script.
 
 See [Using agent mode](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode).
 
@@ -145,8 +145,8 @@ Path-specific instructions use files ending in `.instructions.md` under `.github
 applyTo: "docs/**/*.md"
 ---
 
-Write for beginners. Use short sentences, explain GitHub terminology,
-and include a practical step when documenting a feature.
+Prefer practical steps and links to working examples in this repository.
+Keep product availability and preview-status claims qualified and link to current official documentation.
 ```
 
 The example is in [`.github/instructions/docs.instructions.md`](../.github/instructions/docs.instructions.md).

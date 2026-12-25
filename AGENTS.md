@@ -1,10 +1,10 @@
 # Instructions for AI agents
 
 This repository is a tutorial on GitHub. It is both the explanation (`docs/`) and the working example
-(`.github/`, `hello.cpp`). Keep the two in agreement.
+(`.github/`, `src/hello.cpp`). Keep the two in agreement.
 
 ## Layout
-- `hello.cpp`: the Hello World program, built by the workflows.
+- `src/hello.cpp`: the Hello World program, built by the workflows.
 - `tests/test.sh <exe>`: checks the program's output.
 - `.github/workflows/`: Actions; `.github/actions/build-hello/`: composite action.
 - `scripts/report.sh`: Markdown report of issues, pull requests and workflow runs (`gh` and `jq`).
@@ -13,7 +13,7 @@ This repository is a tutorial on GitHub. It is both the explanation (`docs/`) an
 
 ## Commands
 ```bash
-g++ hello.cpp -o hello && bash tests/test.sh ./hello
+g++ src/hello.cpp -o hello && bash tests/test.sh ./hello
 actionlint                       # lint workflows
 ```
 
