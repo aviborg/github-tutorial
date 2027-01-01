@@ -13,7 +13,7 @@ Keep the real rules in one file and let the others point to it.
 - `.claude/skills/<name>/SKILL.md`: step-by-step guides an agent loads when the task matches the `description`.
   This repository has `add-tutorial-chapter`, `validate-workflows` and `prepare-release`.
 - `.github/agents/*.agent.md`: custom Copilot agents with a small, specific role.
-  This repository has `tester`, `planner`, `reviewer`, `coder` and `tutorial-reviewer`.
+  This repository has `tester`, `planner`, `reviewer`, `coder`, `project-manager` and `tutorial-reviewer`.
 - `.github/workflows/copilot-setup-steps.yml`: prepares the environment for the Copilot cloud agent.
 
 ## Working with agents
