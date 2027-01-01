@@ -18,6 +18,7 @@ on a **runner**. A step runs a command or uses an **action**.
 | `report.yaml` | button, weekly | Read-only permissions, job summary, calling the API |
 | `labels.yaml` | push to `labels.yml`, button | Keeping labels in a file |
 | `copilot-setup-steps.yml` | button, changes to itself | Preparing the Copilot cloud agent |
+| `self-hosted-runner-lab.yaml` | button | A manual-only lab for an isolated self-hosted runner |
 
 `.github/actions/build-hello/` is a **composite action**: your own reusable set of steps.
 The build workflows use Windows and Ubuntu runners. They do not use macOS runners because
