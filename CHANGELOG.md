@@ -24,6 +24,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 - Chapter 10 on GitHub data, insights and auditability, with `scripts/report.sh` and a `report.yaml` workflow.
 - Add a manually triggered, environment-gated deployment simulation.
 - AI agent configuration: `AGENTS.md`, `CLAUDE.md`, Copilot instructions and agent, three skills.
+- Custom `tester`, `planner`, `reviewer`, `coder` and `project-manager` agents for focused repository tasks.
 - More labels, defined in `.github/labels.yml` and synced by a workflow.
 - GitHub Pages site built from `docs/`, deployed on every docs change.
 - Tutorial chapters in `docs/`.
